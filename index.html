@@ -1,2 +1,59 @@
-<h1>Hello World!</h1>
-<p>This was deployed automatically via Jenkins and Docker.</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classy Deployment</title>
+    <style>
+        /* This centers everything on the page */
+        body {
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Classy Purple Gradient */
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        /* The Card Design */
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            text-align: center;
+            max-width: 500px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        h1 {
+            color: #2d3436;
+            font-size: 3rem;
+            margin: 0;
+            font-weight: 800;
+        }
+
+        p {
+            color: #636e72;
+            font-size: 1.2rem;
+            margin-top: 1rem;
+        }
+
+        .highlight {
+            color: #6c5ce7;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Hello!</h1>
+        <p>This was deployed automatically via <br> 
+           <span class="highlight">Jenkins</span> & <span class="highlight">Docker</span>
+        </p>
+    </div>
+</body>
+</html>
